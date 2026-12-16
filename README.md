@@ -160,7 +160,7 @@ Claude: 投标资格建议（通过 / 缺件 / 拒绝）+ 证据证书号
 
 ---
 
-## 7. 与 [`tyc-vendor-assessment`](../tyc-vendor-assessment/) 关系
+## 7. 与 [`tyc-vendor-assessment`](https://github.com/tyc-tech/tyc-vendor-assessment) 关系
 
 | 维度 | 本仓 | `tyc-vendor-assessment` |
 |-----|-----|------------------------|
